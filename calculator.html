@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+        <style>
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            background-color: whitesmoke;
+            margin-top: 50px;
+        }
+
+        .body{
+             border: 2px solid black;
+            padding: 30px;
+            border-radius: 0px;
+            background-color: gray ;
+        }
+
+        button{
+            width: 40px;
+            height: 40px;
+            font-size: 15px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: center ;
+        }
+
+         .numbers{
+            background-color: orange;
+            color: white;
+         }
+
+         .oprater{
+            background-color: orange;
+            color: white;
+         }
+
+         .erase{
+            background-color: green;
+            color: white;
+            width: 50px;
+         }
+
+         .equal {
+            background-color: orange;
+            color: white;
+         }
+
+         #hello{
+            color: black;
+         }
+
+        </style>
+    </head>
+    <body>
+        
+        <div class="">
+      <input type="text" id="hello" disabled>
+      <br>
+      <br>
+      <button class="numbers" onclick="value('1')">1</button>
+      <button class="numbers" onclick="value('2')">2</button>
+      <button class="numbers" onclick="value('3')">3</button>
+      <button class="oprater" onclick="value('*')">*</button>
+      <br>
+      <br>
+      <button class="numbers" onclick="value('4')">4</button>
+      <button class="numbers" onclick="value('5')">5</button>
+      <button class="numbers" onclick="value('6')">6</button>
+      <button class="oprater" onclick="value('+')">+</button>
+      <br>
+      <br>
+      <button class="numbers" onclick="value('7')">7</button>
+      <button class="numbers" onclick="value('8')">8</button>
+      <button class="numbers" onclick="value('9')">9</button>
+      <button class="oprater" onclick="value('/')">/</button>
+      <br>
+      <br>
+      <button class="numbers" onclick="value('.')">.</button>
+      <button class="numbers" onclick="value('0')">0</button>
+      <button class="equal" onclick="calcuate()">=</button>
+      <button class="oprater" onclick="value('-')">-</button>
+      <br>
+      <br>
+      <button class="erase" onclick="clearcut()">AC</button>
+      </div>
+
+      <script>
+
+      function value (sum){
+        document.getElementById("hello").sum += sum;
+      }
+
+      function clearcut (){
+        document.getElementById("hello").sum = "";
+      }
+      
+      function calcuate (){
+        try{
+             document.getElementById("hello").sum = eval (document.getElementById("hello").sum)
+        }catch{
+            document.getElementById("hello").sum = "Error";
+        }
+      }
+
+      </script>
+
+    </body>
+</html>
